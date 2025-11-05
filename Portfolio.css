@@ -1,0 +1,291 @@
+/* Fonts and Reset */
+/* === RESET & BASE STYLES === */
+/* Remove default padding/margin, set consistent sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    background-color: #fffaf7;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Use elegant serif font for headings */
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* === HEADER / NAVBAR === */
+header {
+    background-color: #f7e6e1;
+    position: fixed; /* sticks to the top when scrolling */
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 15px 8%;
+    z-index: 1000; /* stays above other elements */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4em;
+    color: #5a3e36;
+    font-weight: 600;
+}
+/* Navigation menu styling */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5a3e36;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #c1867a;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 10%;
+    background-color: #fdf7f4;
+    flex-wrap: wrap;
+}
+.hero-text {
+    flex: 1;
+    padding-right: 30px;
+}
+.hero-text h2 {
+    font-size: 2.4em;
+    color: #5a3e36;
+}
+.hero-text p {
+    margin: 20px 0;
+    font-size: 1.1em;
+}
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #c1867a;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: #a66a5c;
+}
+
+/* Problem/Solution */
+.problem-solution {
+    text-align: center;
+    padding: 80px 15%;
+    background-color: #fffaf7;
+}
+.subheading {
+    font-style: italic;
+    text-transform: uppercase;
+    color: #a66a5c;
+    margin-bottom: 15px;
+}
+.solution {
+    margin: 25px 0;
+    font-size: 1.3em;
+    color: #5a3e36;
+}
+
+/* Services */
+.services {
+    padding: 80px 10%;
+    background-color: #f7e6e1;
+    text-align: center;
+}
+.services h1 {
+    margin-bottom: 40px;
+}
+.service-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+.card h3 {
+    color: #5a3e36;
+    margin-bottom: 10px;
+}
+.card a {
+    text-decoration: none;
+    color: #c1867a;
+    font-weight: bold;
+}
+
+/* Freebie Section */
+.freebie {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    background-color: #fffaf7;
+    flex-wrap: wrap;
+}
+.freebie-content {
+    flex: 1;
+    padding-right: 30px;
+}
+.freebie-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+}
+.meet-nafisat {
+    background-color: #f9f4f2;
+    padding: 100px 8%;
+}
+/* About */
+.meet-nafisat .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; /* helps it adjust on smaller screens */
+}
+
+.meet-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.meet-text {
+    flex: 1;
+    color: #5a3e36;
+}
+
+.meet-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+.meet-text p {
+    font-family: "Nunito Sans", sans-serif;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.meet-text .small {
+    font-style: italic;
+    font-size: 0.95em;
+    color: #7a625a;
+}
+
+.meet-text .btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #c1867a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.meet-text .btn:hover {
+    background-color: #a46a63;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .meet-nafisat .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .meet-image img {
+        max-width: 100%;
+    }
+}
+
+/* Contact */
+.contact {
+    padding: 80px 10%;
+    background-color: #f7e6e1;
+    text-align: center;
+}
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.contact input, .contact textarea, .contact button {
+    padding: 12px;
+    border: 1px solid #c1867a;
+    border-radius: 5px;
+    font-family: 'Nunito Sans', sans-serif;
+}
+.contact button {
+    background-color: #c1867a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.contact button:hover {
+    background-color: #a66a5c;
+}
+
+/* Footer */
+footer {
+    background-color: #5a3e36;
+    color: white;
+    text-align: center;
+    padding: 20px 10%;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero, .freebie, .about {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text, .freebie-content, .about-text {
+        padding: 0;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
